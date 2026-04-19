@@ -42,5 +42,27 @@ WHERE o.status = 'Delivered'
 GROUP BY p.category 
 ORDER BY revenue DESC; 
 
- 
+-- TASK 3: Employees Earning Above Their Department Average 
+
+SELECT 
+    e.first_name, 
+    e.last_name, 
+    d.name AS department_name, 
+    ROUND(e.salary, 2) AS employee_salary, 
+    ROUND(da.department_avg, 2) AS department_average 
+FROM employees e 
+JOIN departments d 
+    ON e.department_id = d.id 
+JOIN ( 
+    SELECT 
+        department_id, 
+        AVG(salary) AS department_avg 
+    FROM employees 
+    GROUP BY department_id 
+) da 
+    ON e.department_id = da.department_id 
+WHERE e.salary > da.department_avg 
+ORDER BY d.name ASC, e.salary DESC; 
+
+
 

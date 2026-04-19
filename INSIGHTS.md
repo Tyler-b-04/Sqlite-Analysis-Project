@@ -6,3 +6,4 @@
 - Electronics and Furniture together make up almost all of the revenue in the database, while catagories like Grocery at $405.72, and Stationery at $319.24 contribute very little by comparison. 
 - When changing filtering to Delivered orders only, the category ranking does not change as Electronics stays first, followed by Furniture, Grocery, and Stationery. 
 - Delivered orders only revenue is lower in every category, which does make sense because the full dataset also includes Shipped, Pending, and even Cancelled orders. 
+
