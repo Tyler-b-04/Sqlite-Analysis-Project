@@ -7,3 +7,7 @@
 - When changing filtering to Delivered orders only, the category ranking does not change as Electronics stays first, followed by Furniture, Grocery, and Stationery. 
 - Delivered orders only revenue is lower in every category, which does make sense because the full dataset also includes Shipped, Pending, and even Cancelled orders. 
 
+- Employees that are earning above their department average are Farah Garcia in Finance, Maya Bennett in IT, Carol Singh in Marketing, Kira Patel in Operations, and Alice Nguyen in Sales. 
+- The largest positive gap above department average belongs to Alice Nguyen in Sales, earning $72,000 versus a department average of $61,000. 
+- Tampa is the only city with Gold customers, and it has 4 Gold customers. No other city has any Gold-level customers in this database. 
+- The city-level loyalty distribution suggests Tampa is the strongest market for top-tier loyalty, while the other listed cities are made up only of Silver or Bronze customers. 
