@@ -1,7 +1,6 @@
 -- Tyler Bremont
 -- Coding Challenge — SQLite Analysis
 
-
 -- TASK 1: Top 5 Customers by Total Spend
 
 SELECT
@@ -16,4 +15,32 @@ GROUP BY c.id, c.first_name, c.last_name
 ORDER BY total_spend DESC
 LIMIT 5;
 
+-- TASK 2: Total Revenue by Product Category 
+
+SELECT 
+    p.category AS category, 
+    ROUND(SUM(oi.quantity * oi.unit_price), 2) AS revenue 
+FROM products p 
+JOIN order_items oi 
+    ON p.id = oi.product_id 
+JOIN orders o 
+    ON oi.order_id = o.id 
+GROUP BY p.category 
+ORDER BY revenue DESC; 
+
+-- TASK 2: Total Revenue using only Delivered orders 
+
+SELECT 
+    p.category AS category, 
+    ROUND(SUM(oi.quantity * oi.unit_price), 2) AS revenue 
+FROM products p 
+JOIN order_items oi 
+    ON p.id = oi.product_id 
+JOIN orders o 
+    ON oi.order_id = o.id 
+WHERE o.status = 'Delivered' 
+GROUP BY p.category 
+ORDER BY revenue DESC; 
+
+ 
 
